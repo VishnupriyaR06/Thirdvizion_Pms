@@ -191,7 +191,9 @@ const Admin = () => {
     { name: "Project", icon: <FaProjectDiagram /> },
     { name: "Users", icon: <FaUsers /> },
     { name: "Teams", icon: <FaUsersCog /> },
+    
     { name: "Task", icon: <FaTasks /> },
+
     // { name: "Report", icon: <FaFileAlt /> },
   ];
 
